@@ -1,7 +1,7 @@
 # ============================================
 # LangChain Document QA System
 # Using GitHub Models API (FREE!)
-# Built by: Ujwal Dahal
+# Built by: riju bhattaraii
 #
 # METHOD: Manual (no chains) — easy to understand
 #
@@ -326,8 +326,8 @@ st.sidebar.markdown("""
 - 🎈 Streamlit
 
 
-[GitHub](https://github.com/ujju1124) |
-[Portfolio](https://ujwaldahal.com.np)
+[GitHub](https://github.com/riju) |
+[Portfolio](https://rijubhattarai.com.np)
 """)
 
 
