@@ -326,7 +326,7 @@ st.sidebar.markdown("""
 - 🎈 Streamlit
 
 
-[GitHub](https://github.com/riju) |
+[GitHub](https://github.com/rijubhattarai-30) |
 [Portfolio](https://rijubhattarai.com.np)
 """)
 
